@@ -1,0 +1,11 @@
+{
+  "identifier_verified": true,
+  "case_status": "in progress",
+  "assessment_status": "in progress",
+  "steps": [
+    "complete",
+    "canceled"
+  ],
+  "workflow_status": "healthy",
+  "error": "unknown"
+}
